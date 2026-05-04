@@ -1,0 +1,22 @@
+{
+    "experiment_name": "vetpulse-recovery-days",
+    "models": [
+        {
+            "name": "SVR",
+            "mae": 4.937029827970835,
+            "rmse": 5.4831503432790125,
+            "r2": -0.04753748867969931,
+            "mape": 30.203440685113186
+        },
+        {
+            "name": "RandomForest",
+            "mae": 4.827519999999997,
+            "rmse": 5.94661518445577,
+            "r2": -0.23210845298478722,
+            "mape": 28.070905536200218
+        }
+    ],
+    "best_model": "SVR",
+    "best_metric_name": "rmse",
+    "best_metric_value": 5.4831503432790125
+}

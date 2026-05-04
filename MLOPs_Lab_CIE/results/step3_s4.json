@@ -1,0 +1,16 @@
+{
+  "health_endpoint": "/status",
+  "predict_endpoint": "/predict",
+  "port": 8080,
+  "health_response": {
+    "alive": true,
+    "service": "VetPulse recovery_days API"
+  },
+  "test_input": {
+    "animal_weight_kg": 58.6,
+    "condition_severity": 2,
+    "treatment_type_index": 1,
+    "animal_age_years": 8.1
+  },
+  "prediction": 17.240334686101157
+}

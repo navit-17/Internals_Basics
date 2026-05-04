@@ -1,0 +1,7 @@
+{
+    "registered_model_name": "vetpulse-recovery-days-predictor",
+    "version": 1,
+    "run_id": "ec6617551d314af39464ddeba9a2ea55",
+    "source_metric": "rmse",
+    "source_metric_value": 5.4831503432790125
+}

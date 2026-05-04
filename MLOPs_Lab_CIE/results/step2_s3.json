@@ -1,0 +1,12 @@
+{
+    "image_name": "vetpulse-predictor",
+    "image_tag": "v1",
+    "base_image": "python:3.11-slim",
+    "test_input": {
+        "animal_weight_kg": 58.6,
+        "condition_severity": 2,
+        "treatment_type_index": 1,
+        "animal_age_years": 8.1
+    },
+    "prediction": 17.240334686101157
+}
